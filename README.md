@@ -2,6 +2,12 @@
 
 Official Windows installers and automatic update files for **VoidTerm** — SSH, SFTP, terminals, and server tools in one app.
 
+## Latest release: 1.1.32
+
+Open the SSH terminal directly in the selected SFTP folder. When you choose a file, VoidTerm opens the terminal in its containing folder.
+
+[View VoidTerm 1.1.32](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.32) · [View all releases](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases)
+
 ## Download VoidTerm
 
 **[Download VoidTerm Setup.exe](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe)** · [View the latest release](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest)
