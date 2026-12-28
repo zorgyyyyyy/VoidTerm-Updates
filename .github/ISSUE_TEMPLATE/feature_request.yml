@@ -1,0 +1,39 @@
+name: Feature Request
+description: Suggest a new feature or improvement for VoidTerm
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for VoidTerm? Tell us what you'd like to see!
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like added?
+      description: Describe the feature or improvement clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Why would this help?
+      description: What workflow or problem does this solve?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the app
+      options:
+        - Terminal & Connections (SSH / Serial / Telnet / RDP / VNC)
+        - SFTP & File Transfers
+        - Server Tools & Networking
+        - IDE, Workbench & Browser
+        - AI Sessions & Copilot
+        - Themes, UI & Customization
+        - Installer & Updates
+        - Other
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional ideas or examples
+      description: Optional mockups, references, or theme/layout notes.
