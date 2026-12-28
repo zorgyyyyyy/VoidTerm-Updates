@@ -1,51 +1,35 @@
-# VoidTerm updates
+# VoidTerm for Windows
 
-Official Windows installers and automatic update files for **VoidTerm** — SSH, SFTP, terminals, and server tools in one app.
+Manage SSH sessions, transfer files over SFTP, and connect to remote desktops from one app.
 
-## Latest release: 1.1.32
+**[Download VoidTerm for Windows](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe)** · [Latest release](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest) · [All releases](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases)
 
-Open the SSH terminal directly in the selected SFTP folder. When you choose a file, VoidTerm opens the terminal in its containing folder.
+Already installed? Open **Help & Feedback → Check for updates**. Finish active transfers before restarting VoidTerm.
 
-[View VoidTerm 1.1.32](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.32) · [View all releases](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases)
+## What's new in [1.1.33](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.33)
 
-## Download VoidTerm
+- **Browser sign-in prompts** — When VoidTerm detects a sign-in request in a terminal or AI Session, you can review the source and destination. Open the link in VoidTerm, use your default browser, or cancel.
+- **SFTP sync** — Push checks file contents even when sizes match. Pull asks before replacing matching local files. Switching direction keeps your folder choices.
+- **Browser fixes** — Failed requests no longer clear the tab list. SSH routing changes stay on the intended tab, and locking VoidTerm hides the browser.
+- **Connection fixes** — Split SSH panes display output more reliably. Closing a connecting pane or RDP tab cleans up the connection. RDP retries use the updated password and avoid duplicate saved sessions.
+- **Server stats** — Fixed missed initial readings and monitoring that restarted on non-SSH tabs.
 
-**[Download VoidTerm Setup.exe](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe)** · [View the latest release](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest)
+Find the full changelog under **Help & Feedback → Changelog**.
 
-The small custom setup downloads the **latest published stable Windows release** from this repository when you install. It checks the download's size and SHA-256 digest before asking Windows for permission to install.
+## Which file should I download?
 
-The setup filename has no app version because it checks for the latest release each time. GitHub displays spaces in the asset name as dots: **VoidTerm.Setup.exe**. The app's installed version is shown inside VoidTerm.
-
-- Keep an internet connection while setup checks for and downloads the latest release.
-- Download progress is shown, and you can cancel before installation starts.
-- Setup can install VoidTerm or update an existing installation.
-- If GitHub is unavailable or verification fails, setup reports the problem instead of running an unverified download.
-- Older releases may still have versioned setup filenames.
+| File | When to use it |
+| --- | --- |
+| [`VoidTerm.Setup.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe) | Recommended for online installation. The small setup downloads and verifies the latest stable Windows release. |
+| [`VoidTerm-Update-1.1.33.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/download/v1.1.33/VoidTerm-Update-1.1.33.exe) | Full installer for version 1.1.33. Run it directly for offline installation. |
+| `latest.yml` and `.blockmap` | VoidTerm downloads these automatically when needed. |
 
 ## Installing offline
 
-Download **VoidTerm-Update-<version>.exe** from a release's **Assets** while online, copy it to the offline PC, and run it directly. This is the full installer and uses the standard installation screens.
+To use the custom setup screens offline, download both executables from the **same [release](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases)** and put them in the same folder. Run `VoidTerm.Setup.exe`. When it cannot check GitHub, setup verifies the matching installer against its built-in checksum and installs that version.
 
-To keep the custom setup screens offline, save **VoidTerm Setup.exe** and its matching **VoidTerm-Update-<version>.exe** from the **same release** together in one folder. When the latest-release check is unavailable, setup verifies that matching updater against its built-in checksum. Offline mode installs that downloaded version; it cannot check for a newer one.
-
-If a release's files were replaced, download a fresh matching pair. Do not mix an older setup with a different release's updater.
-
-## Updating inside VoidTerm
-
-Open **Help & Feedback → Check for updates**, download the available update, then restart when prompted. Finish active file transfers before restarting.
-
-If an installer is replaced without changing the app version, an already-installed copy may not offer it as a newer update. Download and run setup manually when needed.
-
-## Which file do I need?
-
-| File | Purpose |
-| --- | --- |
-| **VoidTerm.Setup.exe** | Small custom web setup; downloads the latest stable release. |
-| **VoidTerm-Update-<version>.exe** | Full installer used by the automatic updater; also supports manual/offline installation. |
-| **latest.yml** and **.blockmap** | Automatic-update metadata; no need to download these manually. |
-
-See the [release history](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases) for version notes and older downloads. The in-app **Changelog** is under **Help & Feedback**.
+If a release's files were replaced, download both files again. If you already have that version installed, run setup manually to get the replacement.
 
 ## About this repository
 
-This public repository contains release files and update metadata only. VoidTerm's application source is maintained in a separate private repository.
+This public repository distributes official Windows installers and automatic update files. VoidTerm's source code is maintained in a separate private repository.
