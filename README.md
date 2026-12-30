@@ -6,22 +6,23 @@ Manage SSH sessions, transfer files over SFTP, and connect to remote desktops fr
 
 Already installed? Open **Help & Feedback → Check for updates**. Finish active transfers before restarting VoidTerm.
 
-## What's new in [1.1.33](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.33)
+## What's new in [1.1.34](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.34)
 
-- **Browser sign-in prompts** — When VoidTerm detects a sign-in request in a terminal or AI Session, you can review the source and destination. Open the link in VoidTerm, use your default browser, or cancel.
-- **SFTP sync** — Push checks file contents even when sizes match. Pull asks before replacing matching local files. Switching direction keeps your folder choices.
-- **Browser fixes** — Failed requests no longer clear the tab list. SSH routing changes stay on the intended tab, and locking VoidTerm hides the browser.
-- **Connection fixes** — Split SSH panes display output more reliably. Closing a connecting pane or RDP tab cleans up the connection. RDP retries use the updated password and avoid duplicate saved sessions.
-- **Server stats** — Fixed missed initial readings and monitoring that restarted on non-SSH tabs.
+- **Now Playing** has a redesigned title bar and expanded player with a spinning record, album art, and controls that follow your theme.
+- **Christmas Snowfall** lets you roll snowballs and stack them into snowmen. Snow stays behind the video player and leaves its controls clear.
+- **Video Pop-Out** opens the source picker first. Choose the window or screen you want to capture.
+- **Terminals and SFTP** now keep the first local shell prompt visible and keep folders and file selections separate when you switch panes.
+- **Server tools** now report failed requests more clearly. Disk Usage includes hidden files, and Redis Manager lets you load more keys.
+- **Help & Feedback** now includes **Report a bug** and **Request a feature**. Both open a GitHub form with your app version and operating system filled in.
 
-Find the full changelog under **Help & Feedback → Changelog**.
+Read the [full 1.1.34 release notes](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.34) or find the full changelog under **Help & Feedback → Changelog**.
 
 ## Which file should I download?
 
 | File | When to use it |
 | --- | --- |
 | [`VoidTerm.Setup.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe) | Recommended for online installation. The small setup downloads and verifies the latest stable Windows release. |
-| [`VoidTerm-Update-1.1.33.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/download/v1.1.33/VoidTerm-Update-1.1.33.exe) | Full installer for version 1.1.33. Run it directly for offline installation. |
+| [`VoidTerm-Update-1.1.34.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/download/v1.1.34/VoidTerm-Update-1.1.34.exe) | Full installer for version 1.1.34. Run it directly for offline installation. |
 | `latest.yml` and `.blockmap` | VoidTerm downloads these automatically when needed. |
 
 ## Installing offline
