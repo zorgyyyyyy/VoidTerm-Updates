@@ -6,23 +6,20 @@ Manage SSH sessions, transfer files over SFTP, and connect to remote desktops fr
 
 Already installed? Open **Help & Feedback → Check for updates**. Finish active transfers before restarting VoidTerm.
 
-## What's new in [1.1.34](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.34)
+## What's new in [1.1.35](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.35)
 
-- **Now Playing** has a redesigned title bar and expanded player with a spinning record, album art, and controls that follow your theme.
-- **Christmas Snowfall** lets you roll snowballs and stack them into snowmen. Snow stays behind the video player and leaves its controls clear.
-- **Video Pop-Out** opens the source picker first. Choose the window or screen you want to capture.
-- **Terminals and SFTP** now keep the first local shell prompt visible and keep folders and file selections separate when you switch panes.
-- **Server tools** now report failed requests more clearly. Disk Usage includes hidden files, and Redis Manager lets you load more keys.
-- **Help & Feedback** now includes **Report a bug** and **Request a feature**. Both open a GitHub form with your app version and operating system filled in.
+- **Server App Store** — Open **System → Server App Store** on an SSH connection to browse 1,065 Linux tools or search the server’s repositories. Queue several packages and follow installation progress live. Package availability and install permissions depend on the server.
+- **VoidDoom FPS** — Open **Mini Games → VoidDoom FPS** to fight through eight arenas. Hold Space to fire, drag with the left mouse button to aim, and press 1 or 2 to switch weapons.
+- **Interactive Themes** — In **Theme Editor → Full App Looks**, select **Interactive Themes**. Try Cozy Rainstorm, Autumn Breeze, Sakura Wind, Firefly Meadow, Cyber Matrix, or Campfire Embers alongside Christmas Snowfall.
 
-Read the [full 1.1.34 release notes](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.34) or find the full changelog under **Help & Feedback → Changelog**.
+Read the [full 1.1.35 release notes](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/tag/v1.1.35) or find the full changelog under **Help & Feedback → Changelog**.
 
 ## Which file should I download?
 
 | File | When to use it |
 | --- | --- |
 | [`VoidTerm.Setup.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/latest/download/VoidTerm.Setup.exe) | Recommended for online installation. The small setup downloads and verifies the latest stable Windows release. |
-| [`VoidTerm-Update-1.1.34.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/download/v1.1.34/VoidTerm-Update-1.1.34.exe) | Full installer for version 1.1.34. Run it directly for offline installation. |
+| [`VoidTerm-Update-1.1.35.exe`](https://github.com/zorgyyyyyy/VoidTerm-Updates/releases/download/v1.1.35/VoidTerm-Update-1.1.35.exe) | Full installer for version 1.1.35. Run it directly for offline installation. |
 | `latest.yml` and `.blockmap` | VoidTerm downloads these automatically when needed. |
 
 ## Installing offline
